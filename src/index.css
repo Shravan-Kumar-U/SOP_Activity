@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #7a4a12;
+  --color-accent: #d4a017;
+  --color-lightbg: #faf7f2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
